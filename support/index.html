@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #fafafa;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      color: #111;
+    }
+    .subtitle {
+      color: #666;
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 2rem 0 1rem;
+      color: #222;
+    }
+    p {
+      margin-bottom: 1rem;
+    }
+    a {
+      color: #0066cc;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e0e0e0;
+      border-radius: 8px;
+      padding: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .card h2 {
+      margin-top: 0;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+      color: #222;
+    }
+    label .optional {
+      font-weight: 400;
+      color: #999;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      background: #fafafa;
+    }
+    input:focus, textarea:focus {
+      outline: none;
+      border-color: #0066cc;
+      box-shadow: 0 0 0 2px rgba(0, 102, 204, 0.15);
+    }
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+    button {
+      background: #0066cc;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 0.65rem 1.5rem;
+      font-size: 1rem;
+      font-family: inherit;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0055aa;
+    }
+    .faq-item {
+      margin-bottom: 1rem;
+    }
+    .faq-item strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+  <h1>Support</h1>
+  <p class="subtitle">Need help with one of our apps? We'd love to hear from you.</p>
+
+  <div class="card">
+    <h2>Contact Us</h2>
+    <form action="https://formspree.io/f/mlgnlagw" method="POST">
+      <label>Name <span class="optional">(optional)</span></label>
+      <input type="text" name="name" placeholder="Your name">
+
+      <label>Email</label>
+      <input type="email" name="email" required placeholder="your@email.com">
+
+      <label>Message</label>
+      <textarea name="message" required placeholder="How can we help?"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <p style="margin-top: 1rem; text-align: center; color: #666;">
+    Or email us directly at <a href="mailto:jacklenzotti@gmail.com">jacklenzotti@gmail.com</a>
+  </p>
+
+  <div class="card">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-item">
+      <strong>How do I restore my purchases?</strong>
+      <p>Open the app, go to Settings, and tap "Restore Purchases." Make sure you're signed in with the same Apple ID you used for the original purchase.</p>
+    </div>
+    <div class="faq-item">
+      <strong>How do I request a refund?</strong>
+      <p>Refunds for App Store purchases are handled by Apple. Visit <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a> to submit a refund request.</p>
+    </div>
+    <div class="faq-item">
+      <strong>The app isn't working properly. What should I do?</strong>
+      <p>Try closing and reopening the app, or restarting your device. If the issue persists, please reach out using the form above and include details about what's happening.</p>
+    </div>
+  </div>
+</body>
+</html>
